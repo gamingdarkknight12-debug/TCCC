@@ -1,0 +1,22 @@
+{
+    "name": "Cricket.Editor",
+    "rootNamespace": "Cricket.Editor",
+    "references": [
+        "Cricket.Core",
+        "Cricket.Gameplay",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

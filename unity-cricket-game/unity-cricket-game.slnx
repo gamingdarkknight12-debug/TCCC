@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Project Path="Cricket.Tests.EditMode.csproj" />
+  <Project Path="Cricket.Core.csproj" />
+  <Project Path="Cricket.Gameplay.csproj" />
+  <Project Path="Cricket.Editor.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+</Solution>

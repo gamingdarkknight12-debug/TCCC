@@ -1,0 +1,81 @@
+{
+    "name": "CricketControls",
+    "maps": [
+        {
+            "name": "Batting",
+            "id": "a1111111-0000-4000-8000-000000000001",
+            "actions": [
+                { "name": "ToggleFootwork", "type": "Button", "id": "a1111111-0000-4000-8000-000000000010", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Aim", "type": "Value", "id": "a1111111-0000-4000-8000-000000000011", "expectedControlType": "Vector2", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "PlayShot", "type": "Button", "id": "a1111111-0000-4000-8000-000000000012", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "ShotDefence", "type": "Button", "id": "a1111111-0000-4000-8000-000000000020", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "ShotStraightDrive", "type": "Button", "id": "a1111111-0000-4000-8000-000000000021", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "ShotCoverDrive", "type": "Button", "id": "a1111111-0000-4000-8000-000000000022", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "ShotPull", "type": "Button", "id": "a1111111-0000-4000-8000-000000000023", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "ShotCut", "type": "Button", "id": "a1111111-0000-4000-8000-000000000024", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "ShotSweep", "type": "Button", "id": "a1111111-0000-4000-8000-000000000025", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "ShotFlick", "type": "Button", "id": "a1111111-0000-4000-8000-000000000026", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "ShotSlog", "type": "Button", "id": "a1111111-0000-4000-8000-000000000027", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false }
+            ],
+            "bindings": [
+                { "name": "", "id": "a1111111-0000-4000-8001-000000000010", "path": "<Keyboard>/f", "interactions": "", "processors": "", "groups": "", "action": "ToggleFootwork", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "a1111111-0000-4000-8001-000000000011", "path": "<Gamepad>/leftShoulder", "interactions": "", "processors": "", "groups": "", "action": "ToggleFootwork", "isComposite": false, "isPartOfComposite": false },
+
+                { "name": "2DVector", "id": "a1111111-0000-4000-8001-000000000020", "path": "2DVector", "interactions": "", "processors": "", "groups": "", "action": "Aim", "isComposite": true, "isPartOfComposite": false },
+                { "name": "up", "id": "a1111111-0000-4000-8001-000000000021", "path": "<Keyboard>/w", "interactions": "", "processors": "", "groups": "", "action": "Aim", "isComposite": false, "isPartOfComposite": true },
+                { "name": "down", "id": "a1111111-0000-4000-8001-000000000022", "path": "<Keyboard>/s", "interactions": "", "processors": "", "groups": "", "action": "Aim", "isComposite": false, "isPartOfComposite": true },
+                { "name": "left", "id": "a1111111-0000-4000-8001-000000000023", "path": "<Keyboard>/a", "interactions": "", "processors": "", "groups": "", "action": "Aim", "isComposite": false, "isPartOfComposite": true },
+                { "name": "right", "id": "a1111111-0000-4000-8001-000000000024", "path": "<Keyboard>/d", "interactions": "", "processors": "", "groups": "", "action": "Aim", "isComposite": false, "isPartOfComposite": true },
+                { "name": "", "id": "a1111111-0000-4000-8001-000000000025", "path": "<Gamepad>/leftStick", "interactions": "", "processors": "", "groups": "", "action": "Aim", "isComposite": false, "isPartOfComposite": false },
+
+                { "name": "", "id": "a1111111-0000-4000-8001-000000000030", "path": "<Keyboard>/space", "interactions": "", "processors": "", "groups": "", "action": "PlayShot", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "a1111111-0000-4000-8001-000000000031", "path": "<Gamepad>/buttonSouth", "interactions": "", "processors": "", "groups": "", "action": "PlayShot", "isComposite": false, "isPartOfComposite": false },
+
+                { "name": "", "id": "a1111111-0000-4000-8001-000000000040", "path": "<Keyboard>/1", "interactions": "", "processors": "", "groups": "", "action": "ShotDefence", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "a1111111-0000-4000-8001-000000000041", "path": "<Keyboard>/2", "interactions": "", "processors": "", "groups": "", "action": "ShotStraightDrive", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "a1111111-0000-4000-8001-000000000042", "path": "<Keyboard>/3", "interactions": "", "processors": "", "groups": "", "action": "ShotCoverDrive", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "a1111111-0000-4000-8001-000000000043", "path": "<Keyboard>/4", "interactions": "", "processors": "", "groups": "", "action": "ShotPull", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "a1111111-0000-4000-8001-000000000044", "path": "<Keyboard>/5", "interactions": "", "processors": "", "groups": "", "action": "ShotCut", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "a1111111-0000-4000-8001-000000000045", "path": "<Keyboard>/6", "interactions": "", "processors": "", "groups": "", "action": "ShotSweep", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "a1111111-0000-4000-8001-000000000046", "path": "<Keyboard>/7", "interactions": "", "processors": "", "groups": "", "action": "ShotFlick", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "a1111111-0000-4000-8001-000000000047", "path": "<Keyboard>/8", "interactions": "", "processors": "", "groups": "", "action": "ShotSlog", "isComposite": false, "isPartOfComposite": false }
+            ]
+        },
+        {
+            "name": "Bowling",
+            "id": "b2222222-0000-4000-8000-000000000001",
+            "actions": [
+                { "name": "Aim", "type": "Value", "id": "b2222222-0000-4000-8000-000000000010", "expectedControlType": "Vector2", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "ToggleRoundTheWicket", "type": "Button", "id": "b2222222-0000-4000-8000-000000000011", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "ConfirmDelivery", "type": "Button", "id": "b2222222-0000-4000-8000-000000000012", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "DeliveryOutswing", "type": "Button", "id": "b2222222-0000-4000-8000-000000000020", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "DeliveryInswing", "type": "Button", "id": "b2222222-0000-4000-8000-000000000021", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "DeliveryBouncer", "type": "Button", "id": "b2222222-0000-4000-8000-000000000022", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "DeliveryYorker", "type": "Button", "id": "b2222222-0000-4000-8000-000000000023", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "DeliverySlowerBall", "type": "Button", "id": "b2222222-0000-4000-8000-000000000024", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "DeliveryOffCutter", "type": "Button", "id": "b2222222-0000-4000-8000-000000000025", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false }
+            ],
+            "bindings": [
+                { "name": "2DVector", "id": "b2222222-0000-4000-8001-000000000010", "path": "2DVector", "interactions": "", "processors": "", "groups": "", "action": "Aim", "isComposite": true, "isPartOfComposite": false },
+                { "name": "up", "id": "b2222222-0000-4000-8001-000000000011", "path": "<Keyboard>/w", "interactions": "", "processors": "", "groups": "", "action": "Aim", "isComposite": false, "isPartOfComposite": true },
+                { "name": "down", "id": "b2222222-0000-4000-8001-000000000012", "path": "<Keyboard>/s", "interactions": "", "processors": "", "groups": "", "action": "Aim", "isComposite": false, "isPartOfComposite": true },
+                { "name": "left", "id": "b2222222-0000-4000-8001-000000000013", "path": "<Keyboard>/a", "interactions": "", "processors": "", "groups": "", "action": "Aim", "isComposite": false, "isPartOfComposite": true },
+                { "name": "right", "id": "b2222222-0000-4000-8001-000000000014", "path": "<Keyboard>/d", "interactions": "", "processors": "", "groups": "", "action": "Aim", "isComposite": false, "isPartOfComposite": true },
+                { "name": "", "id": "b2222222-0000-4000-8001-000000000015", "path": "<Gamepad>/leftStick", "interactions": "", "processors": "", "groups": "", "action": "Aim", "isComposite": false, "isPartOfComposite": false },
+
+                { "name": "", "id": "b2222222-0000-4000-8001-000000000020", "path": "<Keyboard>/r", "interactions": "", "processors": "", "groups": "", "action": "ToggleRoundTheWicket", "isComposite": false, "isPartOfComposite": false },
+
+                { "name": "", "id": "b2222222-0000-4000-8001-000000000030", "path": "<Keyboard>/space", "interactions": "", "processors": "", "groups": "", "action": "ConfirmDelivery", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "b2222222-0000-4000-8001-000000000031", "path": "<Gamepad>/buttonSouth", "interactions": "", "processors": "", "groups": "", "action": "ConfirmDelivery", "isComposite": false, "isPartOfComposite": false },
+
+                { "name": "", "id": "b2222222-0000-4000-8001-000000000040", "path": "<Keyboard>/1", "interactions": "", "processors": "", "groups": "", "action": "DeliveryOutswing", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "b2222222-0000-4000-8001-000000000041", "path": "<Keyboard>/2", "interactions": "", "processors": "", "groups": "", "action": "DeliveryInswing", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "b2222222-0000-4000-8001-000000000042", "path": "<Keyboard>/3", "interactions": "", "processors": "", "groups": "", "action": "DeliveryBouncer", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "b2222222-0000-4000-8001-000000000043", "path": "<Keyboard>/4", "interactions": "", "processors": "", "groups": "", "action": "DeliveryYorker", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "b2222222-0000-4000-8001-000000000044", "path": "<Keyboard>/5", "interactions": "", "processors": "", "groups": "", "action": "DeliverySlowerBall", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "b2222222-0000-4000-8001-000000000045", "path": "<Keyboard>/6", "interactions": "", "processors": "", "groups": "", "action": "DeliveryOffCutter", "isComposite": false, "isPartOfComposite": false }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

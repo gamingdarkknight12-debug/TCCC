@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7cfeead9ecb75d49b168081a2647821, type: 3}
+  m_Name: Defence
+  m_EditorClassIdentifier: Cricket.Core::Cricket.Core.Data.ShotDefinition
+  shotType: 11
+  allowedFootwork: 0000000001000000i
+  baseAngleDeg: 0
+  powerMultiplier: 0.3
+  elevationBias: 0
+  timingWindowScale: 1.3
+  riskFactor: 0.05
+  idealLines: 02000000i
+  idealLengths: 0200000001000000i
